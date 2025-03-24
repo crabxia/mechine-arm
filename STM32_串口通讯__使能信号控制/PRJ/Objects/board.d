@@ -11,3 +11,9 @@
 .\objects\board.o: ..\LIB\STM32F10x_StdPeriph_Lib_V3.5.0\inc\stm32f10x_rcc.h
 .\objects\board.o: ..\LIB\STM32F10x_StdPeriph_Lib_V3.5.0\inc\stm32f10x_usart.h
 .\objects\board.o: ..\LIB\STM32F10x_StdPeriph_Lib_V3.5.0\inc\misc.h
+.\objects\board.o: ..\LIB\STM32F10x_StdPeriph_Lib_V3.5.0\inc\stm32f10x_exti.h
+.\objects\board.o: ..\BSP\ctrl.h
+.\objects\board.o: ..\BSP\Emm_V5.h
+.\objects\board.o: ..\BSP\usart.h
+.\objects\board.o: ..\BSP\board.h
+.\objects\board.o: ..\DRIVERS\fifo.h

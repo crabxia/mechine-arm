@@ -2,6 +2,8 @@
 #define __BOARD_H
 
 #include "stm32f10x.h"
+#include "stm32f10x_exti.h"
+#include "ctrl.h"
 
 /**********************************************************
 ***	Emm_V5.0步进闭环控制例程
